@@ -88,4 +88,4 @@ Topics covered
 * Supports reproducible experiments in machine leraning and simulations.
 * Useful for controlled randomness in game development and testing.
 
-- (For more information and examples)[https://www.geeksforgeeks.org/python/random-seed-in-python/]
+- [For more information and examples](https://www.geeksforgeeks.org/python/random-seed-in-python/)
