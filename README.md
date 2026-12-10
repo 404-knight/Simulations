@@ -75,3 +75,17 @@ Topics covered
 #### 2. Independent Events.
     - Independent events are events where the probability of one occurring is independent of the  probability of the other.
     - Mathematically, this is expressed as the probability of A intersection B equals the product of the marginal probabilities of A and B
+
+    
+#### Python - random.seed() method ;;; numpy.random.seed() method
+
+- This method is used to initialie the random number generator so that it produces the same sequence of random numbers every time  a program is run.
+
+- Fixing a fixed seed value, randomness becomes reproducible, which is essential for debugging, testing and scientific experiments.
+
+* Ensures consistent results across multiple executions.
+* Helps in debugging and verifying program output.
+* Supports reproducible experiments in machine leraning and simulations.
+* Useful for controlled randomness in game development and testing.
+
+- (For more information and examples)[https://www.geeksforgeeks.org/python/random-seed-in-python/]
