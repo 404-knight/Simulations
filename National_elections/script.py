@@ -12,7 +12,7 @@ p = [0.52076814, 0.67846401, 0.82731745, 0.64722761, 0.03665174,
        0.96263926, 0.0548948 , 0.14092758, 0.54739446, 0.54555576]
 outcomes, sims, probs = [], 1000, p
 
-for _ in range(sims):
+for _ in range(sims): ###:
     # Simulate elections in the 50 states
     election = np.random.binomial(p= probs, n=1)
     # Get average of Red wins and add to `outcomes`
