@@ -28,3 +28,14 @@ def get_revenue(signups):
     return rev
 
 print("Simulated Revenue = ${}".format(get_revenue(get_signups('low', ct_rate, su_rate, 1))[0]))
+
+# Initialize cost_diff
+sims, cost_diff = 10000, 3000
+
+# Get revenue when the cost is 'low' and when the cost is 'high'
+rev_low = get_revenue(get_signups('low', ct_rate, su_rate, sims))
+rev_high = get_revenue(get_signups('high', ct_rate,su_rate, sims))
+
+# calculate fraction of times rev_high - rev_low is less than cost_diff
+frac = sum([ (rev_high[i] - rev_low[i]) < cost_diff for i in range(sims)])/sims
+print("Probability of losing money = {}".format(frac))
