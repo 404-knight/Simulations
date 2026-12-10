@@ -49,4 +49,29 @@ Topics covered
      2. Determine how to simulate one random outcome.
      3. Determine rule for success - this could involve a combination of events.
      4. Sample repeatedly and count successes.
-     5. Calculate the frequency of success as an estimate of probability
+     5. Calculate the frequency of success as an estimate of probability.
+     
+     
+     
+### More Probability Concepts.
+
+#### 1. Conditional Probability
+ - The conditional probability of an event A given event B is defined as the probability of A occuring given that B has already occurred.
+ - It's calculated as the probability of A intersection B divided by the probability of B.
+ - The probability of B given A is the probability of B intersection A divided by the probability of A.
+ - In both cases, notice that the numerators are identical.
+ - If we assume that neither P(A) nor P(B) is zero, then we can easily derive the Bayes' rule.
+ 
+ #### 2. Bayes Rule
+ - Helps understand the probability of an event using prior knowledge about factors that might have influenced that event.
+ 
+ * Conditional Probability
+    - P(A|B) = P(A $$A \cap B$$)/P(B)
+    
+  * Bayes' Rule:
+  
+    - P(A|B) = (P(B|A)P(A))/P(B)
+    
+#### 2. Independent Events.
+    - Independent events are events where the probability of one occurring is independent of the  probability of the other.
+    - Mathematically, this is expressed as the probability of A intersection B equals the product of the marginal probabilities of A and B
