@@ -1,5 +1,7 @@
 ### Statistical Simulation in Python
 
+- Simply put, a simulation involves repeated random sampling.
+
 Topics covered
 * Basics of randomness and simulation.
 * Simulation and probability.
