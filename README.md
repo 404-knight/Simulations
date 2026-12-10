@@ -38,7 +38,7 @@ Topics covered
 #### 2. Probability
  - Given a sample space, probability is a number that helps us understand the likelihood of occurrence of an event within that sample space.
  
-#### Mutually exclusive events.
+#### 3. Mutually exclusive events.
  - Two events, A and B, are mutually exclusive if they cannot occur at the same time, implying that the probability of them occuring jointly is zero.
  - In general, the probability of two events A and B is the probability of A plus the probability of B minus the probability of A & B occuring together.
  
