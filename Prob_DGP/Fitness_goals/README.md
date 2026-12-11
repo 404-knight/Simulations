@@ -1,4 +1,4 @@
-Fitness goals
+### Fitness goals
 
 Let's model how activity levels impact weight loss using modern fitness trackers. On days when you go to the gym, you average around 15k steps, and around 5k steps otherwise. You go to the gym 40% of the time. Let's model the step counts in a day as a Poisson random variable with a mean dependent on whether or not you go to the gym.
 
