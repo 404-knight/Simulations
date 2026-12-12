@@ -27,3 +27,8 @@
 #### Steps involved;
  
  - A permutation test is a kind of non-parametric test, which only assumes that it is possible for all treatment groups to be very similar. 
+ - Consider data from two groups A and B. A permutation basically involves the following steps.
+ 1. First we determine the test statistic, usually the difference in means of the two groups
+ 2. The observations are pooled and a new dataset is generated for every possible permutation of labels in groups A and B. In practice, it gets restrictive to llok at every single permutation, so we use a random sample of the possible permutations.
+ 3. Calculate the difference in means of these datasets. This set of calculated differences is the exact distribution of te difference in means under the null hypothesis where the group labels are irrelevant
+ 4. As a final step, we can check to see where our statistic falls in this distribution. For instance, if the statistic falls within the 95% confidence interval, we can say that there's no real difference between groups A and B
