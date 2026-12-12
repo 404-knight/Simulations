@@ -3,6 +3,12 @@
 
 ### Resampling methods
 1. Bootstrap resampling - a dataset is sampled repeatedly without replacement.
+ 
+ - The name bootstrapping refers to the fact that we use an existing dataset to simulate multiple different datasets.
+
+ - Some bootstrapped statistics, especially those concerning dispersion of the data like standard deviation tend to be inherently biased.Balanced bootstrap may help correct this bias.
+
+ - Keep in mind that the reliability of the bootstrap is dependent on the original sample being a reasonable representation of the population.
 
 2. Jackknife resampling - similar to bootstrapping, except that there is no random sampling.
    - Instead, one or more observations from the original dataset are systematically excluding in creating new datasets.
