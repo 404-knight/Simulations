@@ -15,4 +15,15 @@
    - Useful in estimating the bias and variance of estimators.
    - Seen as linear approximations of bootstrapping.
 
+- Developed by John Turkey and saw this procedure as a quick tool that could be applied to a variety of problems.
+- It is particularly useful when the underlying distribution of the data is unknown.
+
+- Just like bootstrapping, you create multiple samples from the original dataset and calculate your statistic for each of the samples. What differs is how these samples are created.
+
 3. Permutation testing - involves switching the labels in a dataset.
+
+- Permutation tries to obtain the distribution of the test statistic under te null without making any strong assumptions about the data as opposed to classical tests like the t-test and ch-squared test which rely on probability distributions.
+
+#### Steps involved;
+ 
+ - A permutation test is a kind of non-parametric test, which only assumes that it is possible for all treatment groups to be very similar. 
