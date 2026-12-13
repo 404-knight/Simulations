@@ -32,3 +32,15 @@
  2. The observations are pooled and a new dataset is generated for every possible permutation of labels in groups A and B. In practice, it gets restrictive to llok at every single permutation, so we use a random sample of the possible permutations.
  3. Calculate the difference in means of these datasets. This set of calculated differences is the exact distribution of te difference in means under the null hypothesis where the group labels are irrelevant
  4. As a final step, we can check to see where our statistic falls in this distribution. For instance, if the statistic falls within the 95% confidence interval, we can say that there's no real difference between groups A and B
+
+ ### Power(Statistical Power)
+
+ - Power is defined as the probability of correctly rejecting the null hypothesis given a true alternative hypothesis.
+ - Think of it as the ability of the test or experiment to detect an effect or difference between treatment and control if it really exists.
+ - Power depends on the sample size, significance level alpha and the effect size. Typically, 80% power is recommended as  good statistical hygiene.
+ - A power analysis is prformed before running an experiment and is typically used to determine the sample size needed to detect our hypothesized effect size.
+ - Once we know our data generating process, this task can be easily achieved using simulation.
+
+ Example: Suppose you find that the time users spend on your website is normally distributed and you simulate time spent by control users. You can then simulate time spent by treatment users by increasing the mean by the effect size, say 10%. The number of samples in both cases is initially fixed at a small number, say 50. Now just run a t-test or a permutation test from our earlier lesson, and get a p-value. Repeat this process a number of times and calculate the fraction of times this p-value was less than 0.05. This is your power. If power is less than 80%, increase the sample size and rerun the process. If it is greater than or equal to 80%, stop. You've found a sample size that gives you 80% power to detect a 10% change at a significance level of 0.05. 
+
+
